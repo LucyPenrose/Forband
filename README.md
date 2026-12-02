@@ -13,6 +13,8 @@ I do not use AI and the code I write does not save any important information. No
 The app does not cumminicate with any api. Everything is handled locally.
 
 It includes bug fixes, optimization in user workflow but just like WorkFlow Förband's optimizations are less with anything it interacts with and more so with client side.
-This is a bridge for ease of access. Speed, utility and catering to specific scenario and user needs that are not accounted for in the genral development of other systems
+This is a bridge for ease of access. Speed, utility and catering to specific scenario and user needs that are not accounted for in the general development of other systems
 Some features will be cut because they are either no longer needed/have been added as functionality directly on web apps this tool interacts with or because they are simply longer neede due to new sytems.
+
+Untill a public build/stable version of Förband is released I will not be taking feature request. Thank you ❤️
 
