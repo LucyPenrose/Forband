@@ -1,4 +1,4 @@
-# Forband
+# Förband
 Finding ways to fix issues and thing's I do not like on certain web apps.
 
 Förband is an updated port of Workflow.
